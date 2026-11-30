@@ -13,8 +13,8 @@
 ## GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=avoidminzo&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7DD3FC&icon_color=A78BFA&text_color=C9D1D9&include_all_commits=true" alt="Minzo's GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=avoidminzo&hide_border=true&background=0D1117&ring=A78BFA&fire=22D3EE&currStreakLabel=7DD3FC&sideLabels=8B949E&dates=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3" alt="Contribution streak" />
+  <img height="195" src="https://raw.githubusercontent.com/avoidminzo/avoidminzo/main/assets/stats.svg" alt="Minzo's GitHub stats" />
+  <img height="195" src="https://raw.githubusercontent.com/avoidminzo/avoidminzo/main/assets/streak.svg" alt="Contribution streak" />
 </p>
 
 ## Contribution snake
