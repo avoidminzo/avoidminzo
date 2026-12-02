@@ -4,8 +4,7 @@
 
 <br />
 
-<a href="https://github.com/avoidminzo?tab=followers"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Favoidminzo&query=%24.followers&label=followers&style=for-the-badge&color=03080D&labelColor=0A3358&logo=github&logoColor=7FD4FF" alt="Followers" /></a>
-<a href="https://github.com/avoidminzo?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Favoidminzo&query=%24.public_repos&label=repos&style=for-the-badge&color=03080D&labelColor=0A3358&logo=github&logoColor=7FD4FF" alt="Repositories" /></a>
+<a href="https://github.com/avoidminzo?tab=followers"><img src="https://img.shields.io/github/followers/avoidminzo?style=for-the-badge&labelColor=0A3358&color=03080D&logo=github&logoColor=7FD4FF" alt="Followers" /></a>
 
 </div>
 
