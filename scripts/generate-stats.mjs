@@ -103,48 +103,58 @@ const n = (value) => value.toLocaleString("en-US");
 const font = "Segoe UI, Ubuntu, Helvetica, Arial, sans-serif";
 const data = await collect();
 
+const cardDefs = `<defs>
+    <linearGradient id="cardbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03080D"/>
+      <stop offset="0.55" stop-color="#07253D"/>
+      <stop offset="1" stop-color="#0A3358"/>
+    </linearGradient>
+  </defs>`;
+
 const stats = `<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub stats for ${login}">
   <title>GitHub stats for ${login}</title>
-  <rect x="0.5" y="0.5" width="494" height="194" rx="12" fill="#0D1117" stroke="#30363D"/>
-  <text x="24" y="34" font-family="${font}" font-size="16" font-weight="600" fill="#7DD3FC">${login}'s GitHub Stats</text>
-  <text x="471" y="34" text-anchor="end" font-family="${font}" font-size="10" fill="#6E7681">auto-updated hourly</text>
-  <line x1="24" y1="46" x2="471" y2="46" stroke="#21262D"/>
+  ${cardDefs}
+  <rect x="0.5" y="0.5" width="494" height="194" rx="12" fill="url(#cardbg)" stroke="#12395C"/>
+  <text x="24" y="34" font-family="${font}" font-size="16" font-weight="600" fill="#7FD4FF">${login}'s GitHub Stats</text>
+  <text x="471" y="34" text-anchor="end" font-family="${font}" font-size="10" fill="#6F8CA3">auto-updated hourly</text>
+  <line x1="24" y1="46" x2="471" y2="46" stroke="#12395C"/>
 
-  <rect x="24" y="70" width="3" height="24" rx="1.5" fill="#A78BFA"/>
-  <text x="36" y="90" font-family="${font}" font-size="28" font-weight="700" fill="#E6EDF3">${n(data.contributions)}</text>
-  <text x="36" y="110" font-family="${font}" font-size="11" letter-spacing="0.8" fill="#8B949E">CONTRIBUTIONS · LAST YEAR</text>
+  <rect x="24" y="70" width="3" height="24" rx="1.5" fill="#7FD4FF"/>
+  <text x="36" y="90" font-family="${font}" font-size="28" font-weight="700" fill="#EAF6FF">${n(data.contributions)}</text>
+  <text x="36" y="110" font-family="${font}" font-size="11" letter-spacing="0.8" fill="#7D9BB2">CONTRIBUTIONS · LAST YEAR</text>
 
-  <rect x="260" y="70" width="3" height="24" rx="1.5" fill="#FBBF24"/>
-  <text x="272" y="90" font-family="${font}" font-size="28" font-weight="700" fill="#E6EDF3">${n(data.stars)}</text>
-  <text x="272" y="110" font-family="${font}" font-size="11" letter-spacing="0.8" fill="#8B949E">STARS EARNED</text>
+  <rect x="260" y="70" width="3" height="24" rx="1.5" fill="#3FA9E8"/>
+  <text x="272" y="90" font-family="${font}" font-size="28" font-weight="700" fill="#EAF6FF">${n(data.stars)}</text>
+  <text x="272" y="110" font-family="${font}" font-size="11" letter-spacing="0.8" fill="#7D9BB2">STARS EARNED</text>
 
-  <rect x="24" y="132" width="3" height="24" rx="1.5" fill="#22D3EE"/>
-  <text x="36" y="152" font-family="${font}" font-size="28" font-weight="700" fill="#E6EDF3">${n(data.repos)}</text>
-  <text x="36" y="172" font-family="${font}" font-size="11" letter-spacing="0.8" fill="#8B949E">PUBLIC REPOSITORIES</text>
+  <rect x="24" y="132" width="3" height="24" rx="1.5" fill="#12A8E8"/>
+  <text x="36" y="152" font-family="${font}" font-size="28" font-weight="700" fill="#EAF6FF">${n(data.repos)}</text>
+  <text x="36" y="172" font-family="${font}" font-size="11" letter-spacing="0.8" fill="#7D9BB2">PUBLIC REPOSITORIES</text>
 
-  <rect x="260" y="132" width="3" height="24" rx="1.5" fill="#39D353"/>
-  <text x="272" y="152" font-family="${font}" font-size="28" font-weight="700" fill="#E6EDF3">${n(data.followers)}</text>
-  <text x="272" y="172" font-family="${font}" font-size="11" letter-spacing="0.8" fill="#8B949E">FOLLOWERS</text>
+  <rect x="260" y="132" width="3" height="24" rx="1.5" fill="#5FB8F0"/>
+  <text x="272" y="152" font-family="${font}" font-size="28" font-weight="700" fill="#EAF6FF">${n(data.followers)}</text>
+  <text x="272" y="172" font-family="${font}" font-size="11" letter-spacing="0.8" fill="#7D9BB2">FOLLOWERS</text>
 </svg>
 `;
 
 const streak = `<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Contribution streak for ${login}">
   <title>Contribution streak for ${login}</title>
-  <rect x="0.5" y="0.5" width="494" height="194" rx="12" fill="#0D1117" stroke="#30363D"/>
-  <text x="24" y="34" font-family="${font}" font-size="16" font-weight="600" fill="#7DD3FC">Contribution Streak</text>
-  <text x="471" y="34" text-anchor="end" font-family="${font}" font-size="10" fill="#6E7681">auto-updated hourly</text>
-  <line x1="24" y1="46" x2="471" y2="46" stroke="#21262D"/>
+  ${cardDefs}
+  <rect x="0.5" y="0.5" width="494" height="194" rx="12" fill="url(#cardbg)" stroke="#12395C"/>
+  <text x="24" y="34" font-family="${font}" font-size="16" font-weight="600" fill="#7FD4FF">Contribution Streak</text>
+  <text x="471" y="34" text-anchor="end" font-family="${font}" font-size="10" fill="#6F8CA3">auto-updated hourly</text>
+  <line x1="24" y1="46" x2="471" y2="46" stroke="#12395C"/>
 
-  <text x="98" y="104" text-anchor="middle" font-family="${font}" font-size="34" font-weight="700" fill="#E6EDF3">${n(data.contributions)}</text>
-  <text x="98" y="128" text-anchor="middle" font-family="${font}" font-size="11" letter-spacing="0.8" fill="#8B949E">TOTAL CONTRIBUTIONS</text>
+  <text x="98" y="104" text-anchor="middle" font-family="${font}" font-size="34" font-weight="700" fill="#EAF6FF">${n(data.contributions)}</text>
+  <text x="98" y="128" text-anchor="middle" font-family="${font}" font-size="11" letter-spacing="0.8" fill="#7D9BB2">TOTAL CONTRIBUTIONS</text>
 
-  <line x1="192" y1="70" x2="192" y2="145" stroke="#21262D"/>
-  <text x="247" y="104" text-anchor="middle" font-family="${font}" font-size="34" font-weight="700" fill="#22D3EE">${n(data.current)}</text>
-  <text x="247" y="128" text-anchor="middle" font-family="${font}" font-size="11" letter-spacing="0.8" fill="#8B949E">CURRENT STREAK</text>
+  <line x1="192" y1="70" x2="192" y2="145" stroke="#12395C"/>
+  <text x="247" y="104" text-anchor="middle" font-family="${font}" font-size="34" font-weight="700" fill="#7FD4FF">${n(data.current)}</text>
+  <text x="247" y="128" text-anchor="middle" font-family="${font}" font-size="11" letter-spacing="0.8" fill="#7D9BB2">CURRENT STREAK</text>
 
-  <line x1="302" y1="70" x2="302" y2="145" stroke="#21262D"/>
-  <text x="396" y="104" text-anchor="middle" font-family="${font}" font-size="34" font-weight="700" fill="#A78BFA">${n(data.longest)}</text>
-  <text x="396" y="128" text-anchor="middle" font-family="${font}" font-size="11" letter-spacing="0.8" fill="#8B949E">LONGEST STREAK</text>
+  <line x1="302" y1="70" x2="302" y2="145" stroke="#12395C"/>
+  <text x="396" y="104" text-anchor="middle" font-family="${font}" font-size="34" font-weight="700" fill="#3FA9E8">${n(data.longest)}</text>
+  <text x="396" y="128" text-anchor="middle" font-family="${font}" font-size="11" letter-spacing="0.8" fill="#7D9BB2">LONGEST STREAK</text>
 </svg>
 `;
 

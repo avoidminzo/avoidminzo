@@ -21,7 +21,7 @@ jobs:
           github_user_name: avoidminzo
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%2312A8E8&color_dots=%230B1B2B,%23123A5C,%230A5A8C,%231287C4,%237FD4FF
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4

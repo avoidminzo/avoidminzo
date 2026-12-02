@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="190" viewBox="0 0 1600 190" fill="none" role="img" aria-label="Let's build something together">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1600" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#03080D"/>
+      <stop offset="0.5" stop-color="#082138"/>
+      <stop offset="1" stop-color="#03080D"/>
+    </linearGradient>
+
+    <linearGradient id="fline" x1="0" y1="0" x2="1600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#12A8E8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7FD4FF" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#12A8E8" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="fglow" cx="0" cy="0" r="1" gradientTransform="translate(800 95) rotate(90) scale(520 150)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#12A8E8" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#12A8E8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="190" fill="url(#fbg)"/>
+  <rect width="1600" height="190" fill="url(#fglow)"/>
+  <rect x="0" y="0" width="1600" height="2" fill="url(#fline)"/>
+
+  <text x="800" y="86" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="1" fill="#EAF6FF">Let&#8217;s build something together</text>
+  <text x="800" y="126" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0.6" fill="#7D9BB2">Open to collaboration, freelance work and interesting problems.</text>
+</svg>

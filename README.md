@@ -4,9 +4,9 @@
 
 <br />
 
-<a href="https://github.com/avoidminzo?tab=followers"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Favoidminzo&query=%24.followers&label=followers&style=for-the-badge&color=0D1117&labelColor=161B22&logo=github" alt="Followers" /></a>
-<a href="https://github.com/avoidminzo?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Favoidminzo&query=%24.public_repos&label=repos&style=for-the-badge&color=0D1117&labelColor=161B22&logo=github" alt="Repositories" /></a>
-<img src="https://komarev.com/ghpvc/?username=avoidminzo&style=for-the-badge&color=0D1117&label=PROFILE+VIEWS" alt="Profile views" />
+<a href="https://github.com/avoidminzo?tab=followers"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Favoidminzo&query=%24.followers&label=followers&style=for-the-badge&color=03080D&labelColor=0A3358&logo=github&logoColor=7FD4FF" alt="Followers" /></a>
+<a href="https://github.com/avoidminzo?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Favoidminzo&query=%24.public_repos&label=repos&style=for-the-badge&color=03080D&labelColor=0A3358&logo=github&logoColor=7FD4FF" alt="Repositories" /></a>
+<img src="https://komarev.com/ghpvc/?username=avoidminzo&style=for-the-badge&color=03080D&labelColor=0A3358&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
@@ -35,16 +35,16 @@
 ## Tech stack
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-6D28D9?style=flat-square" alt="Artificial Intelligence" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-A78BFA?style=flat-square&logoColor=white" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/Backend-0F766E?style=flat-square" alt="Backend" />
-  <img src="https://img.shields.io/badge/Web%20Development-0891B2?style=flat-square" alt="Web Development" />
-  <img src="https://img.shields.io/badge/Face%20Recognition-7C3AED?style=flat-square" alt="Face Recognition" />
-  <img src="https://img.shields.io/badge/DSA-1D4ED8?style=flat-square" alt="Data Structures and Algorithms" />
-  <img src="https://img.shields.io/badge/Automation-0E7490?style=flat-square" alt="Automation" />
+  <img src="https://img.shields.io/badge/Python-03080D?style=flat-square&logo=python&logoColor=7FD4FF" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-03080D?style=flat-square&logo=javascript&logoColor=7FD4FF" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-03080D?style=flat-square&logo=nodedotjs&logoColor=7FD4FF" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-03080D?style=flat-square" alt="Artificial Intelligence" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-03080D?style=flat-square" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Backend-03080D?style=flat-square" alt="Backend" />
+  <img src="https://img.shields.io/badge/Web%20Development-03080D?style=flat-square" alt="Web Development" />
+  <img src="https://img.shields.io/badge/Face%20Recognition-03080D?style=flat-square" alt="Face Recognition" />
+  <img src="https://img.shields.io/badge/DSA-03080D?style=flat-square" alt="Data Structures and Algorithms" />
+  <img src="https://img.shields.io/badge/Automation-03080D?style=flat-square" alt="Automation" />
 </p>
 
 ## Projects
@@ -59,10 +59,16 @@
 ## Find me
 
 <p>
-  <a href="https://github.com/avoidminzo"><img src="https://img.shields.io/badge/GitHub-avoidminzo-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:rupauonyt@gmail.com"><img src="https://img.shields.io/badge/Email-rupauonyt@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://rupayon-chakrabarty-2009.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-visit-22D3EE?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio" /></a>
-  <img src="https://img.shields.io/badge/Discord-rsc___007-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord: rsc___007" />
+  <a href="https://github.com/avoidminzo"><img src="https://img.shields.io/badge/GitHub-avoidminzo-03080D?style=flat-square&logo=github&logoColor=7FD4FF" alt="GitHub" /></a>
+  <a href="mailto:rupauonyt@gmail.com"><img src="https://img.shields.io/badge/Email-rupauonyt@gmail.com-03080D?style=flat-square&logo=gmail&logoColor=7FD4FF" alt="Email" /></a>
+  <a href="https://rupayon-chakrabarty-2009.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-visit-03080D?style=flat-square&logo=netlify&logoColor=7FD4FF" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/Discord-rsc___007-03080D?style=flat-square&logo=discord&logoColor=7FD4FF" alt="Discord: rsc___007" />
 </p>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/avoidminzo/avoidminzo/main/assets/footer.svg" alt="Let's build something together" width="100%" />
+
+</div>
 
 <sub>Exploring AI, Machine Learning and Backend Development — building things, breaking things, learning along the way.</sub>
